@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://acmeauto.example.com/sitemap.xml

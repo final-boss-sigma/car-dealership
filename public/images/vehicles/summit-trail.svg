@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Summit Trail off-road truck illustration</title>
+  <desc id="desc">Stylized illustration of an off-road truck with rugged accents.</desc>
+  <defs>
+    <linearGradient id="summitGradient" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0ea5e9" />
+      <stop offset="1" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0f172a" />
+  <rect x="50" y="190" width="700" height="190" rx="95" fill="url(#summitGradient)" opacity="0.9" />
+  <rect x="110" y="225" width="580" height="110" rx="55" fill="#e0f2fe" opacity="0.15" />
+  <circle cx="230" cy="350" r="52" fill="#bae6fd" />
+  <circle cx="230" cy="350" r="30" fill="#60a5fa" />
+  <circle cx="570" cy="350" r="52" fill="#bae6fd" />
+  <circle cx="570" cy="350" r="30" fill="#60a5fa" />
+  <path d="M150 245h500c25 0 45 34 55 60H90c10-36 30-60 60-60z" fill="#1d4ed8" opacity="0.45" />
+  <text x="400" y="130" text-anchor="middle" font-size="48" font-family="Helvetica, Arial, sans-serif" fill="#bfdbfe">
+    Summit Trail
+  </text>
+</svg>
