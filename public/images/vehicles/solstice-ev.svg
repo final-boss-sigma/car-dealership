@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Solstice EV electric vehicle illustration</title>
+  <desc id="desc">Stylized illustration of an electric vehicle with clean gradients.</desc>
+  <defs>
+    <linearGradient id="solsticeGradient" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10b981" />
+      <stop offset="1" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#082f49" />
+  <rect x="50" y="170" width="700" height="180" rx="90" fill="url(#solsticeGradient)" opacity="0.95" />
+  <rect x="120" y="210" width="560" height="100" rx="50" fill="#f8fafc" opacity="0.15" />
+  <circle cx="220" cy="330" r="46" fill="#dcfce7" />
+  <circle cx="220" cy="330" r="24" fill="#6ee7b7" />
+  <circle cx="580" cy="330" r="46" fill="#dcfce7" />
+  <circle cx="580" cy="330" r="24" fill="#6ee7b7" />
+  <path d="M140 230h520c28 0 44 35 52 55H95c8-32 26-55 45-55z" fill="#0f766e" opacity="0.5" />
+  <text x="400" y="120" text-anchor="middle" font-size="48" font-family="Helvetica, Arial, sans-serif" fill="#bbf7d0">
+    Solstice EV
+  </text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Venture X SUV illustration</title>
+  <desc id="desc">Stylized illustration of a mid-size SUV ready for adventure.</desc>
+  <defs>
+    <linearGradient id="ventureGradient" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f97316" />
+      <stop offset="1" stop-color="#facc15" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#172554" />
+  <rect x="60" y="180" width="680" height="190" rx="95" fill="url(#ventureGradient)" opacity="0.9" />
+  <rect x="120" y="215" width="560" height="110" rx="55" fill="#fff7ed" opacity="0.15" />
+  <circle cx="230" cy="340" r="48" fill="#fef9c3" />
+  <circle cx="230" cy="340" r="26" fill="#fde68a" />
+  <circle cx="570" cy="340" r="48" fill="#fef9c3" />
+  <circle cx="570" cy="340" r="26" fill="#fde68a" />
+  <path d="M150 235h500c24 0 42 30 50 55H100c6-28 23-55 50-55z" fill="#b45309" opacity="0.4" />
+  <text x="400" y="120" text-anchor="middle" font-size="48" font-family="Helvetica, Arial, sans-serif" fill="#fef3c7">
+    Venture X
+  </text>
+</svg>

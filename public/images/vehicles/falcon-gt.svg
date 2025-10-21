@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Falcon GT sports coupe illustration</title>
+  <desc id="desc">Stylized illustration of a sports coupe with energetic gradients.</desc>
+  <defs>
+    <linearGradient id="falconGradient" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ef4444" />
+      <stop offset="1" stop-color="#fb923c" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#0b1120" />
+  <rect x="60" y="180" width="680" height="170" rx="85" fill="url(#falconGradient)" opacity="0.95" />
+  <rect x="110" y="210" width="580" height="110" rx="55" fill="#f8fafc" opacity="0.15" />
+  <circle cx="220" cy="340" r="48" fill="#e2e8f0" />
+  <circle cx="220" cy="340" r="26" fill="#94a3b8" />
+  <circle cx="580" cy="340" r="48" fill="#e2e8f0" />
+  <circle cx="580" cy="340" r="26" fill="#94a3b8" />
+  <path d="M150 230h500c25 0 45 25 55 50H95c6-32 25-50 55-50z" fill="#991b1b" opacity="0.5" />
+  <text x="400" y="120" text-anchor="middle" font-size="48" font-family="Helvetica, Arial, sans-serif" fill="#fecaca">
+    Falcon GT
+  </text>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "extends": ["next/core-web-vitals"],
+  "rules": {
+    "react/jsx-sort-props": "off",
+    "no-console": ["warn", { "allow": ["warn", "error", "info"] }]
+  }
+}
